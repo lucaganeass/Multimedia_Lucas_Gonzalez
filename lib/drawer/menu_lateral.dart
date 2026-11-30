@@ -1,14 +1,6 @@
-import 'package:flutter/material.dart';
-import 'enlace1.dart';
-import 'enlace2.dart';
-import 'enlace3.dart';
-import 'enlace4.dart';
-import 'enlace5.dart';
-import 'enlace6.dart';
-import 'enlace7.dart';
-import 'enlace8.dart';
-import 'enlace9.dart';
-import 'enlace10.dart';
+import 'package:flutter_application_1/screens/enlace1.dart';
+
+import '../exports.dart';
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
 
@@ -27,30 +19,26 @@ class MenuLateral extends StatelessWidget {
                         "https://ichef.bbci.co.uk/news/660/cpsprodpb/6AFE/production/_102809372_machu.jpg"),
                     fit: BoxFit.cover)),
           ),
-          Ink(
-            color: Colors.indigo,
-            child: ListTile(
+          ListTile(
+            title: const Text("Ejercicio 1"),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(MaterialPageRoute(
+                  builder: (BuildContext context) => const Enlace1()));
+            },
+          ),
+          ListTile(
               title: const Text(
                 "Ejercicio 2",
-                style: TextStyle(color: Colors.white),
               ),
               onTap: () {
                 Navigator.of(context).pop();
                 Navigator.of(context).push(MaterialPageRoute(
-                    builder: (BuildContext context) => const Enlace1()));
+                    builder: (BuildContext context) => const Enlace2()));
               },
             ),
-          ),
           ListTile(
             title: const Text("Ejercicio 3"),
-            onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace2()));
-            },
-          ),
-          ListTile(
-            title: const Text("Ejercicio 4"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -58,7 +46,7 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 5"),
+            title: const Text("Ejercicio 4"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -66,7 +54,7 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 6"),
+            title: const Text("Ejercicio 5"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -74,7 +62,7 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 7"),
+            title: const Text("Ejercicio 6"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -82,7 +70,7 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 8"),
+            title: const Text("Ejercicio 7"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -90,7 +78,7 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 9"),
+            title: const Text("Ejercicio 8"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
@@ -98,11 +86,19 @@ class MenuLateral extends StatelessWidget {
             },
           ),
           ListTile(
-            title: const Text("Ejercicio 10"),
+            title: const Text("Ejercicio 9"),
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
                   builder: (BuildContext context) => const Enlace9()));
+            },
+          ),
+          ListTile(
+            title: const Text("Ejercicio 10"),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(MaterialPageRoute(
+                  builder: (BuildContext context) => const Enlace10()));
             }
           ),
            ListTile(
@@ -110,9 +106,25 @@ class MenuLateral extends StatelessWidget {
             onTap: () {
               Navigator.of(context).pop();
               Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace10()));
+                  builder: (BuildContext context) => const Enlace11()));
             }
-          )
+          ),
+          ListTile(
+            title: const Text("Ejercicio 12"),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(MaterialPageRoute(
+                  builder: (BuildContext context) => const Enlace12()));
+            }
+          ),
+           ListTile(
+            title: const Text("Ejercicio 13"),
+            onTap: () {
+              Navigator.of(context).pop();
+              Navigator.of(context).push(MaterialPageRoute(
+                  builder: (BuildContext context) => const Enlace13()));
+            }
+          ),
         ],
       ),
     );

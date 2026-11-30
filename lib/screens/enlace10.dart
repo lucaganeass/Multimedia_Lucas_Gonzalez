@@ -1,12 +1,57 @@
-import 'package:flutter/material.dart';
-import 'package:flutter_application_1/screens/enlace10_componentes/fotos.dart';
-import 'package:flutter_application_1/screens/enlace10_componentes/historias.dart';
-import 'enlace10_componentes/perfil.dart';
-import 'enlace10_componentes/descripcion.dart';
+import '../exports.dart';
+
 
 class Enlace10 extends StatelessWidget {
   const Enlace10({super.key});
+
+  // This widget is the root of your application.
+  @override
+  Widget build(BuildContext context) {
   
+    return MaterialApp(
+      debugShowCheckedModeBanner: false, 
+      title: 'Flutter Demo',
+      theme: ThemeData(
+
+        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
+      ),
+      home: Scaffold(appBar: AppBar(title: Text("Ejercicio 10"),), drawer: const MenuLateral() ,body: MyHomePage(title: ''),),
+
+    );
+  }
+}
+
+class MyHomePage extends StatefulWidget {
+  const MyHomePage({super.key, required this.title});
+
+
+  final String title;
+  
+  @override
+  State<MyHomePage> createState() => _MyHomePageState();
+}
+
+class _MyHomePageState extends State<MyHomePage> {
+  int _counter = 0;
+
+  void _incrementCounter() {
+    setState(() {
+
+      _counter++;
+    });
+  }
+
+  void _decreaseCounter(){
+    setState(() {
+      _counter--;
+    });
+  }
+
+  void zeroCounter(){
+    setState(() {
+      _counter = 0;
+    });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -14,29 +59,36 @@ class Enlace10 extends StatelessWidget {
     final altoPantalla = tamanio.height;
     final anchoPantalla = tamanio.width;
     return Scaffold(
-      appBar: AppBar( title: Row(children: [
-        Spacer(),
-        Text("Ejercicio 11"),
-              Icon(
-              	Icons.verified,
-              	color: Colors.cyan,
-        	      	size: 24.0,
-            	),
-              Spacer(),
-                Icon(
-              	Icons.more_horiz,
-              	color: Colors.black,
-        	      	size: 24.0,
-            	)],
-              
-      )),
-        body: Center(
-            child: Column(children: [
-              Perfil(),
-              Descripcion(),
-              Padding(padding: EdgeInsetsGeometry.all(altoPantalla * 0.03), child: Historias(),),
-              Fotos(),
-            ],)
-        ));
+      appBar: AppBar(
+        
+        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
+
+        title: Text(widget.title),
+      ),
+      body: Center(
+        
+        child: Column(
+
+          mainAxisAlignment: .center,
+          children: [
+            const Text('You have pushed the button this many times:'),
+            Text(
+              '$_counter',
+              style: Theme.of(context).textTheme.headlineMedium,
+            ),
+            Row(
+              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+              children: [
+                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: _decreaseCounter, child: Text("Pulsa para restar 1"))),
+                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: zeroCounter, child: Text("Reestablecer"))),
+                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: _incrementCounter, child: Text("Pulsa para sumar 1")))
+              ]
+            )
+            
+    
+          ],
+        ),
+      ),
+    );
   }
 }

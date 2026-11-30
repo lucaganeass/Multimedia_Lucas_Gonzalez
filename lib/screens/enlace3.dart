@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../exports.dart';
 
 
 class Enlace3 extends StatelessWidget {
@@ -8,46 +8,35 @@ class Enlace3 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        	appBar: AppBar(
-          	title: Center(
-            	child: Text('Ejercicio 4'),
-          	),
-	        ),
-        	body:
-        	Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children: const <Widget>[
-            	Icon(
-              	Icons.favorite,
-              	color: Colors.pink,
-        	      	size: 24.0,
-            	),
-            	Icon(
-              	Icons.audiotrack,
-              	color: Colors.green,
-              	size: 30.0,
-            	),
-            	Icon(
-              	Icons.beach_access,
-         	   	color: Colors.blue,
-              	size: 36.0,
-            	),
-              Icon(
-                Icons.abc,
-                color: Colors.yellow,
-                size: 35.0,
-              ),
-              Icon(
-                Icons.access_alarm,
-                color: Colors.brown,
-                size: 30.0,
-              )
-          	],
-        	)
-    	);
-	
-   }
+      appBar: AppBar(
+        title: const Text("Tercer ejercicio"),
+      ),drawer: const MenuLateral(),
+      body: Column(
+          children: [
+            Container(
+              width: 500,
+              height: 50,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/bolaNegra.jpg'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 55,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/aonohako.png'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 50,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/bullseye.webp'),
+            ),
+            Divider(),
+          ],
+        ),
+      );
+
+  }
 }
-
-
-  

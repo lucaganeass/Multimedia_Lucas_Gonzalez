@@ -1,7 +1,4 @@
-import 'package:flutter/rendering.dart';
-import 'package:flutter_linkify/flutter_linkify.dart';
-import 'package:flutter/material.dart';
-import 'package:url_launcher/url_launcher.dart';
+import '../../exports.dart';
 
 class Descripcion extends StatelessWidget {
   const Descripcion({super.key});
@@ -10,7 +7,6 @@ class Descripcion extends StatelessWidget {
   Widget build(BuildContext context) {
 
     final tamanio = MediaQuery.of(context).size;
-    final altoPantalla = tamanio.height;
     final anchoPantalla = tamanio.width;
     final Uri _url = Uri.parse('https://mewgenics.wiki.gg/wiki/Chaos!');
     Future<void> _launchUrl() async {

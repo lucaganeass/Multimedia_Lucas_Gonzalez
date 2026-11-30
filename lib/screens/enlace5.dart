@@ -1,6 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:google_fonts/google_fonts.dart';
-import 'package:bordered_text/bordered_text.dart';
+import '../exports.dart';
+
 
 class Enlace5 extends StatelessWidget {
   const Enlace5({super.key});
@@ -9,62 +8,48 @@ class Enlace5 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-        	appBar: AppBar(
-          	title: Center(
-            	child: Text('Ejercicio 6'),
-          	),
-	        ),
-        	body:
-        	Column(
+      appBar: AppBar(
+        title: const Text("Quinto ejercicio"),
+      ),drawer: const MenuLateral(),
+      body: Column(
           children: [
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: BorderedText(child: Text(
-                "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo",
-           	 maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                style: GoogleFonts.fuggles(
-            color: Colors.indigo,
-            fontSize: 100
-          )
-          )
-              )
-              ),
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children: [Expanded(child: Text(
-                "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo",
-           	 maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                 style: TextStyle(
-                fontFamily: 'RasleyHeights'
-              ),
-
-              )
-              )
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children: [
-            	Expanded(child: Text(
-                "En un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempoEn un lugar de la Mancha, de cuyo nombre no quiero acordarme, no ha mucho tiempo",
-           	 maxLines: 1,
-                overflow: TextOverflow.ellipsis,
-                 style: TextStyle(
-                fontFamily: 'Svetze'
-              ),
-
-              )
-              )
-          	],
-        	)
+            Container(
+              width: 500,
+              height: 100,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/bolaNegra.jpg'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 100,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/aonohako.png'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 100,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/bullseye.webp'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 100,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/chi.webp'),
+            ),
+            Divider(),
+            Container(
+              width: 500,
+              height: 100,
+              padding: const EdgeInsets.all(10),
+              child: Image.asset('assets/images/olivia.webp'),
+            ),
           ],
         ),
-    	);
+      );
 
   }
 }

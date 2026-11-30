@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../exports.dart';
 
 
 class Enlace7 extends StatelessWidget {
@@ -7,141 +7,40 @@ class Enlace7 extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final size = MediaQuery.of(context).size;
-    final height = size.height;
-    // final orientation = MediaQuery.of(context).orientation;
-
-
     return Scaffold(
-      appBar: AppBar( title: Text("Ejercicio 2")),
-        body: Column( children: [
-          Expanded(child: Row( 
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: 
-                Column(
+      appBar: AppBar(
+        title: const Text("Ejercicio 7"),
+      ),drawer: const MenuLateral(),
+      body: Column(
           children: [
           Row(
           	mainAxisAlignment: MainAxisAlignment.spaceAround,
           	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/gato.png'), height: height/ 5
-              )),
+            	Expanded(child: Image(image: NetworkImage(
+                        "https://ichef.bbci.co.uk/news/660/cpsprodpb/6AFE/production/_102809372_machu.jpg"),
+                    height: 100, repeat: ImageRepeat.repeat)),
               
           	],
         	),
           Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Gato", textAlign: TextAlign.center )),
-          	],
-        	),
-          ],
-        )
+          	mainAxisAlignment: MainAxisAlignment.spaceAround,
+          	children: [Expanded(child: Image(image: NetworkImage(
+                        "https://imgs.search.brave.com/vmmiyOFdgTjapKH_YfJmbCJpe9EN3Tc7BpdkHzihp3g/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9leHRl/cm5hbC1wcmV2aWV3/LnJlZGQuaXQvYnJp/dG5leS1zcGVhcnMt/c2hlbGwtbmV2ZXIt/YmUtbWUtdjAtaWFZ/Vk9YU0lyNUNjVDl6/Q2VBTzZ6M1FJMHhn/RjFVZGpvR0lVazcz/TDBXWS5qcGVnP3dp/ZHRoPTY0MCZjcm9w/PXNtYXJ0JmF1dG89/d2VicCZzPTY3YjBi/ZTc4YzRkODY0YjNl/YWNkYjUxODQ2NDBm/NmQ3ZTkyNzMwMmE"),
+                    height: 100, repeat: ImageRepeat.repeat)
               )
-              ,
           	],
-            )),
-            Expanded(child: Row(children: [
-              Expanded(child: 
-                Column(
-          children: [
+        	),
           Row(
           	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/verbatim.png'), height: height/ 5
-              )),
-              
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Verbatim", textAlign: TextAlign.center )),
-          	],
-        	),
-          ],
-        )
-              ), 
-              Expanded(child: 
-                Column(
-          children: [
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/olivia.webp'), height: height/ 5
-              )),
-              
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Olivia", textAlign: TextAlign.center )), 
-          	],
-        	),
-          ],
-        )
+          	children: [
+            	Expanded(child: Image(image: AssetImage('assets/images/gato.png'), height: 100, repeat: ImageRepeat.repeat
               )
-            ],)),
-            Expanded(child: Row(children: [
-              Expanded(child: 
-                Column(
-          children: [
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/chi.webp'), height: height/ 5
-              )),
-              
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Chinatsu Kano", textAlign: TextAlign.center )),
-          	],
-        	),
-          ],
-        )
-              ),
-              Expanded(child: 
-                Column(
-          children: [
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/bolaNegra.jpg'), height: height/ 5
-              )),
-              
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Bola Negra", textAlign: TextAlign.center )),
-          	],
-        	),
-          ],
-        )
-              ),
-              Expanded(child: 
-                Column(
-          children: [
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.spaceAround,
-          	children:[
-            	Expanded(child: Image(image: AssetImage('assets/images/bullseye.webp'), height: height/ 5
-              )),
-              
-          	],
-        	),
-          Row(
-          	mainAxisAlignment: MainAxisAlignment.center,
-          	children: [Expanded(child: Text("Bullseye", textAlign: TextAlign.center )),
-          	],
-        	),
-          ],
-        )
               )
-            ],))
+          	],
+        	)
+          ],
+        ),
+      );
 
-            ]
-        ));
   }
 }
- 

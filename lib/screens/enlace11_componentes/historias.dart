@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../../exports.dart';
 
 
 class Historias extends StatelessWidget {
@@ -84,7 +84,52 @@ class Historias extends StatelessWidget {
             backgroundImage: AssetImage("assets/images/guts.png"),
           )),
           Text("Guts")
-  ])
+  ]),
+  Column(children: [
+      Container(decoration: BoxDecoration(shape: BoxShape.circle),
+          child: 
+          CircleAvatar(
+            radius: altoPantalla * 0.03,
+            backgroundImage: AssetImage("assets/images/yourName.png"),
+          )),
+          Text("Name")
+  ]),
+  Column(children: [
+      Container(decoration: BoxDecoration(shape: BoxShape.circle),
+          child: 
+          CircleAvatar(
+            radius: altoPantalla * 0.03,
+            backgroundImage: AssetImage("assets/images/invite.png"),
+          )),
+          Text("Invite")
+  ]),
+  Column(children: [
+      Container(decoration: BoxDecoration(shape: BoxShape.circle),
+          child: 
+          CircleAvatar(
+            radius: altoPantalla * 0.03,
+            backgroundImage: AssetImage("assets/images/primetime.png"),
+          )),
+          Text("Primetime")
+  ]),
+  Column(children: [
+      Container(decoration: BoxDecoration(shape: BoxShape.circle),
+          child: 
+          CircleAvatar(
+            radius: altoPantalla * 0.03,
+            backgroundImage: AssetImage("assets/images/nathan.png"),
+          )),
+          Text("Nathan")
+  ]),
+  Column(children: [
+      Container(decoration: BoxDecoration(shape: BoxShape.circle),
+          child: 
+          CircleAvatar(
+            radius: altoPantalla * 0.03,
+            backgroundImage: AssetImage("assets/images/miasma.png"),
+          )),
+          Text("Miasma")
+  ]),
   ],
 )),
 

@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../../exports.dart';
 
 
 class Fotos extends StatelessWidget {
@@ -22,6 +22,15 @@ class Fotos extends StatelessWidget {
     Image(image: AssetImage("assets/images/primetime.png"),),
     Image(image: AssetImage("assets/images/nathan.png"),),
     Image(image: AssetImage("assets/images/miasma.png"),),
+    Image(image: AssetImage("assets/images/residentEvil.png"),),
+    Image(image: AssetImage("assets/images/bolaNegra.jpg"),),
+    Image(image: AssetImage("assets/images/bullseye.webp"),),
+    Image(image: AssetImage("assets/images/olivia.webp"),),
+    Image(image: AssetImage("assets/images/guts.png"),),
+    Image(image: AssetImage("assets/images/chi.webp"),),
+    Image(image: AssetImage("assets/images/aonohako.png"),),
+    Image(image: AssetImage("assets/images/verbatim.png"),),
+
 
   ],
 )

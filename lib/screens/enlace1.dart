@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import '../exports.dart';
 
 
 class Enlace1 extends StatelessWidget {
@@ -8,14 +8,19 @@ class Enlace1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar( title: Text("Ejercicio 2")),
-        body: Center(
-            child: Column(children: [
-           Center(
-              child: Image.asset("assets/images/gato.png"))
-              //textDirection: TextDirection.ltr,
-              ,
-          Text("Lucas González Aneas"),
-        ])));
+        appBar: AppBar(
+          title: Text('Lucas González Aneas', style: GoogleFonts.fuggles(
+            color: Colors.indigo,
+            fontSize: 100
+          )),
+        ),
+        drawer: const MenuLateral(),
+        body:  Center(
+          
+          child: Text('https://github.com/lucaganeass/Multimedia_Lucas_Gonzalez.git', style: GoogleFonts.aboreto(
+            color: Colors.indigo,
+            fontSize: 100),)
+        ),
+      );
   }
 }

@@ -1,92 +1,37 @@
-import 'package:flutter/material.dart';
+import '../exports.dart';
 
 
 class Enlace9 extends StatelessWidget {
   const Enlace9({super.key});
 
-  // This widget is the root of your application.
-  @override
-  Widget build(BuildContext context) {
-  
-    return MaterialApp(
-      title: 'Flutter Demo',
-      theme: ThemeData(
-
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: const MyHomePage(title: 'Ejercicio 10'),
-    );
-  }
-}
-
-class MyHomePage extends StatefulWidget {
-  const MyHomePage({super.key, required this.title});
-
-
-  final String title;
-  
-  @override
-  State<MyHomePage> createState() => _MyHomePageState();
-}
-
-class _MyHomePageState extends State<MyHomePage> {
-  int _counter = 0;
-
-  void _incrementCounter() {
-    setState(() {
-
-      _counter++;
-    });
-  }
-
-  void _decreaseCounter(){
-    setState(() {
-      _counter--;
-    });
-  }
-
-  void zeroCounter(){
-    setState(() {
-      _counter = 0;
-    });
-  }
 
   @override
   Widget build(BuildContext context) {
-    final tamanio = MediaQuery.of(context).size;
-    final altoPantalla = tamanio.height;
-    final anchoPantalla = tamanio.width;
     return Scaffold(
-      appBar: AppBar(
-
-        backgroundColor: Theme.of(context).colorScheme.inversePrimary,
-
-        title: Text(widget.title),
+      appBar: AppBar( title: Text("Ejercicio 9")),
+      drawer: const MenuLateral(),
+        body: Align(
+  alignment: Alignment.topCenter,
+  child: Container(
+    margin: EdgeInsets.only(top: 20),
+    decoration: BoxDecoration(
+      shape: BoxShape.circle,
+      border: Border.all(
+        color: Colors.orange,
+        width: 10,
       ),
-      body: Center(
-
-        child: Column(
-
-          mainAxisAlignment: .center,
-          children: [
-            const Text('You have pushed the button this many times:'),
-            Text(
-              '$_counter',
-              style: Theme.of(context).textTheme.headlineMedium,
-            ),
-            Row(
-              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-              children: [
-                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: _decreaseCounter, child: Text("Pulsa para restar 1"))),
-                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: zeroCounter, child: Text("Reestablecer"))),
-                SizedBox(width: anchoPantalla * 0.25, child: ElevatedButton(onPressed: _incrementCounter, child: Text("Pulsa para sumar 1")))
-              ]
-            )
-            
-    
-          ],
-        ),
+    ),
+    width: 280,
+    height: 280,
+    alignment: Alignment.center,
+    child: Text(
+      'H',
+      style: TextStyle(
+        fontSize: 180,
+        color: Colors.orange,
       ),
-    );
+    ),
+  ),
+));
   }
 }
