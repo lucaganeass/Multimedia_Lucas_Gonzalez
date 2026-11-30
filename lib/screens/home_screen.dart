@@ -1,17 +1,11 @@
 import '../exports.dart';
 
-
-void main() => runApp(const MyApp());
-
 class MyApp extends StatelessWidget {
   const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      title: 'Ventana 1',
-      home: Scaffold(
+    return Scaffold(
         appBar: AppBar(
           title: Text('Inicio', style: GoogleFonts.fuggles(
             color: Colors.indigo,
@@ -25,7 +19,6 @@ class MyApp extends StatelessWidget {
             color: Colors.indigo,
             fontSize: 100),)
         ),
-      ),
-    );
+      );
   }
 }

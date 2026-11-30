@@ -7,12 +7,7 @@ class Enlace13 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
   
-    return MaterialApp(
-      debugShowCheckedModeBanner: false, 
-      title: 'Ejercicio 13',
-      home: Scaffold(appBar: AppBar(title: Text("Ejercicio 13"),), drawer: const MenuLateral() ,body: MyHomePagee(title: ''),),
-
-    );
+    return Scaffold(appBar: AppBar(title: Text("Ejercicio 13"),) ,body: MyHomePagee(title: ''),);
   }
 }
 

@@ -4,8 +4,8 @@ export 'drawer/menu_lateral.dart';
 
 export 'dart:math';
 export 'dart:async';
-
-
+export 'package:flutter_application_1/screens/home_screen.dart';
+export 'screens/enlace1.dart';
 export 'screens/enlace2.dart';
 export 'screens/enlace3.dart';
 export 'screens/enlace4.dart';

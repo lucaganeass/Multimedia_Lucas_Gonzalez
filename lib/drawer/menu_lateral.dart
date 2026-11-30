@@ -1,5 +1,3 @@
-import 'package:flutter_application_1/screens/enlace1.dart';
-
 import '../exports.dart';
 class MenuLateral extends StatelessWidget {
   const MenuLateral({super.key});
@@ -22,9 +20,7 @@ class MenuLateral extends StatelessWidget {
           ListTile(
             title: const Text("Ejercicio 1"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace1()));
+              Navigator.pushNamed(context, '/enlace1');
             },
           ),
           ListTile(
@@ -32,97 +28,73 @@ class MenuLateral extends StatelessWidget {
                 "Ejercicio 2",
               ),
               onTap: () {
-                Navigator.of(context).pop();
-                Navigator.of(context).push(MaterialPageRoute(
-                    builder: (BuildContext context) => const Enlace2()));
+               Navigator.pushNamed(context, '/enlace2');
               },
             ),
           ListTile(
             title: const Text("Ejercicio 3"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace3()));
+             Navigator.pushNamed(context, '/enlace3');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 4"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace4()));
+              Navigator.pushNamed(context, '/enlace4');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 5"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace5()));
+              Navigator.pushNamed(context, '/enlace5');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 6"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace6()));
+              Navigator.pushNamed(context, '/enlace6');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 7"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace7()));
+              Navigator.pushNamed(context, '/enlace7');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 8"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace8()));
+              Navigator.pushNamed(context, '/enlace8');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 9"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace9()));
+              Navigator.pushNamed(context, '/enlace9');
             },
           ),
           ListTile(
             title: const Text("Ejercicio 10"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace10()));
+              Navigator.pushNamed(context, '/enlace10');
             }
           ),
            ListTile(
             title: const Text("Ejercicio 11"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace11()));
+              Navigator.pushNamed(context, '/enlace11');
             }
           ),
           ListTile(
             title: const Text("Ejercicio 12"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace12()));
+              Navigator.pushNamed(context, '/enlace12');
             }
           ),
            ListTile(
             title: const Text("Ejercicio 13"),
             onTap: () {
-              Navigator.of(context).pop();
-              Navigator.of(context).push(MaterialPageRoute(
-                  builder: (BuildContext context) => const Enlace13()));
+              Navigator.pushNamed(context, '/enlace13');
             }
           ),
         ],

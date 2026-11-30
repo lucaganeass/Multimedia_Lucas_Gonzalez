@@ -42,9 +42,7 @@ class _RandomColors extends State<Enlace12> {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
-      debugShowCheckedModeBanner: false,
-      home: Scaffold(
+    return Scaffold(
         appBar: AppBar(
           title: Text('Ejercicio 12'),
         ),
@@ -79,8 +77,7 @@ class _RandomColors extends State<Enlace12> {
             ),
           ],
         ),
-      ),
-    );
+      );
   }
 
 

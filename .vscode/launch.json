@@ -6,7 +6,7 @@
     "configurations": [
 
         {
-            "program": "lib/screens/home_screen.dart",
+            "program": "lib/screens/main.dart",
             "name": "Dart",
             "type": "dart",
             "request": "launch",
@@ -14,20 +14,20 @@
         },
 
         {
-            "program": "lib/screens/home_screen.dart",
+            "program": "lib/screens/main.dart",
             "name": "flutter_application_1",
             "request": "launch",
             "type": "dart"
         },
         {
-            "program": "lib/screens/home_screen.dart",
+            "program": "lib/screens/main.dart",
             "name": "flutter_application_1 (profile mode)",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile"
         },
         {
-            "program": "lib/screens/home_screen.dart",
+            "program": "lib/screens/main.dart",
             "name": "flutter_application_1 (release mode)",
             "request": "launch",
             "type": "dart",

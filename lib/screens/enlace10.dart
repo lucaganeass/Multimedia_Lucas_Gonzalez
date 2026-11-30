@@ -8,16 +8,7 @@ class Enlace10 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
   
-    return MaterialApp(
-      debugShowCheckedModeBanner: false, 
-      title: 'Flutter Demo',
-      theme: ThemeData(
-
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: Scaffold(appBar: AppBar(title: Text("Ejercicio 10"),), drawer: const MenuLateral() ,body: MyHomePage(title: ''),),
-
-    );
+    return  Scaffold(appBar: AppBar(title: Text("Ejercicio 10"),),body: MyHomePage(title: ''),);
   }
 }
 
