@@ -46,7 +46,6 @@ class _RandomColors extends State<Enlace12> {
         appBar: AppBar(
           title: Text('Ejercicio 12'),
         ),
-        backgroundColor: Colors.white,
         drawer: const MenuLateral(),
         body: Column(
           mainAxisAlignment: MainAxisAlignment.spaceEvenly,

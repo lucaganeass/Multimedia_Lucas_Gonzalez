@@ -19,7 +19,7 @@ export 'screens/enlace11.dart';
 export 'screens/enlace12.dart';
 export 'screens/enlace13.dart';
 
-
+export '../theme.dart';
 export 'package:flutter/rendering.dart';
 export 'package:flutter_linkify/flutter_linkify.dart';
 export 'package:url_launcher/url_launcher.dart';

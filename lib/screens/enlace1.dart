@@ -8,6 +8,7 @@ class Enlace1 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
+        
         appBar: AppBar(
           title: Text('Lucas González Aneas', style: GoogleFonts.fuggles(
             color: Colors.indigo,

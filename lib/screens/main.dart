@@ -5,7 +5,11 @@ void main(){
     runApp(
       MaterialApp(
       debugShowCheckedModeBanner: false,
-        title: 'App Lucas',
+      theme: ThemeData(
+          scaffoldBackgroundColor: lightTheme.primaryColorLight
+
+      ), 
+      title: 'App Lucas',
       initialRoute: '/',
       routes: <String,WidgetBuilder>{
         '/':(context) => const MyApp(),

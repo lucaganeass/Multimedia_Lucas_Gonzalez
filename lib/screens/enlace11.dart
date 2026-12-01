@@ -8,7 +8,6 @@ class Enlace11 extends StatelessWidget {
   Widget build(BuildContext context) {
     final tamanio = MediaQuery.of(context).size;
     final altoPantalla = tamanio.height;
-    final anchoPantalla = tamanio.width;
     return Scaffold(
       appBar: AppBar( title: Row(children: [
         Spacer(),
